@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="PARCELFLOW/PARCELFLOW.vcxproj" Id="ba0af3e9-2374-4cf6-8bab-fe9137a6a96b" />
+</Solution>

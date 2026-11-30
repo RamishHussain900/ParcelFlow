@@ -1,0 +1,6 @@
+1 "P1001" "" "" "Parcel Registration" "New parcel registered in PARCELFLOW." "Not Registered" "Registered" "09/11/2026" "09:01:20" 0 0
+2 "P1001" "" "" "Service Request Created" "Service requested: Collection" "Registered" "Pending Collection" "09/11/2026" "09:02:39" 0 0
+3 "" "" "C101" "Resource Registration" "New resource registered: Main Collection Counter" "Not Registered" "Available" "09/11/2026" "09:04:23" 0 0
+4 "P1001" "REQ-1001" "" "Request Processing" "Request selected from the priority queue for processing." "Pending" "Processing" "09/11/2026" "09:05:35" 0 0
+5 "P1001" "REQ-1001" "C101" "Resource Assignment" "Resource assigned: Main Collection Counter" "Available" "Occupied" "09/11/2026" "09:07:19" 1 1
+6 "P1001" "" "" "Parcel Status Update" "Parcel status manually updated." "Pending Collection" "On Hold" "09/11/2026" "09:11:13" 1 1
